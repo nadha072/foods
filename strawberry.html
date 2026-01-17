@@ -1,0 +1,2139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strawberry Asia - Premium Strawberries from Nuwara Eliya, Sri Lanka</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700;800&display=swap"
+        rel="stylesheet">
+    <style>
+        /* CSS Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-red: #e63946;
+            --sri-lanka-red: #FF0000;
+            --sri-lanka-green: #00534C;
+            --sri-lanka-orange: #FFB300;
+            --primary-green: #2a9d8f;
+            --accent-yellow: #f4a261;
+            --accent-pink: #ffafcc;
+            --dark-green: #1B4332;
+            --light-pink: #ffe8e8;
+            --cream: #fff9ec;
+            --white: #ffffff;
+            --off-white: #f8f9fa;
+            --dark-gray: #333333;
+            --light-gray: #e9ecef;
+            --nuwara-bg: #e6f2ff;
+            --transition: all 0.3s ease;
+            --shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            --border-radius: 12px;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: var(--dark-gray);
+            background-color: var(--off-white);
+            overflow-x: hidden;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            line-height: 1.3;
+            margin-bottom: 1rem;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            color: var(--sri-lanka-red);
+        }
+
+        h2 {
+            font-size: 2.2rem;
+            color: var(--sri-lanka-green);
+            position: relative;
+            padding-bottom: 0.5rem;
+        }
+
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 80px;
+            height: 4px;
+            background-color: var(--sri-lanka-red);
+            border-radius: 2px;
+        }
+
+        h3 {
+            font-size: 1.6rem;
+            color: var(--sri-lanka-green);
+        }
+
+        p {
+            margin-bottom: 1.2rem;
+            font-size: 1.1rem;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        section {
+            padding: 5rem 1.5rem;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .text-center h2::after {
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.9rem 2.2rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: var(--transition);
+            border: none;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background-color: var(--sri-lanka-red);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--sri-lanka-green);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow);
+        }
+
+        .btn-secondary {
+            background-color: var(--sri-lanka-green);
+            color: var(--white);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--sri-lanka-red);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow);
+        }
+
+        .btn-pink {
+            background-color: var(--accent-pink);
+            color: var(--dark-gray);
+        }
+
+        .btn-pink:hover {
+            background-color: var(--sri-lanka-red);
+            color: var(--white);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow);
+        }
+
+        .section-title {
+            margin-bottom: 3rem;
+        }
+
+        .flag-stripe {
+            height: 4px;
+            width: 100%;
+            background: linear-gradient(to right, var(--sri-lanka-orange), var(--sri-lanka-green), var(--sri-lanka-red));
+            margin-bottom: 1rem;
+        }
+
+        /* Header and Navigation */
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            padding: 1rem 0;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+
+        .logo-icon {
+            color: var(--sri-lanka-red);
+            font-size: 2.2rem;
+        }
+
+        .logo-text {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--sri-lanka-green);
+        }
+
+        .logo-text span {
+            color: var(--sri-lanka-red);
+        }
+
+        .logo-sri {
+            font-size: 0.9rem;
+            color: var(--sri-lanka-orange);
+            margin-top: -5px;
+            font-weight: 600;
+        }
+
+        .nav-list {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-link {
+            font-weight: 600;
+            font-size: 1.1rem;
+            position: relative;
+            padding: 0.5rem 0;
+            transition: var(--transition);
+        }
+
+        .nav-link:hover {
+            color: var(--sri-lanka-red);
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background-color: var(--sri-lanka-red);
+            transition: var(--transition);
+            border-radius: 1.5px;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.8rem;
+            color: var(--dark-green);
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1587393855524-087f83d95bc9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80');
+            background-size: cover;
+            background-position: center;
+            color: var(--white);
+            text-align: center;
+            padding: 10rem 1.5rem;
+            margin-top: 80px;
+            position: relative;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            color: var(--white);
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            max-width: 700px;
+            margin: 0 auto 2.5rem;
+        }
+
+        .location-tag {
+            display: inline-block;
+            background-color: rgba(255, 255, 255, 0.2);
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            margin-top: 1rem;
+            border: 2px solid var(--white);
+        }
+
+        .hero-image-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero-strawberry-logo {
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 5px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+            opacity: 0.7;
+        }
+
+        .hero-strawberry-logo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* About Section */
+        .about {
+            background-color: var(--nuwara-bg);
+        }
+
+        .about-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .about-image {
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        .about-image img {
+            width: 100%;
+            height: auto;
+            transition: var(--transition);
+        }
+
+        .about-image img:hover {
+            transform: scale(1.05);
+        }
+
+        .owner-info {
+            background-color: var(--white);
+            padding: 1.5rem;
+            border-radius: var(--border-radius);
+            margin-top: 1.5rem;
+            box-shadow: var(--shadow);
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .owner-avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 3px solid var(--sri-lanka-red);
+        }
+
+        .owner-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Products Section */
+        .products {
+            background-color: var(--light-pink);
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 2.5rem;
+            margin-top: 2rem;
+        }
+
+        .product-card {
+            background-color: var(--white);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .product-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background-color: var(--sri-lanka-red);
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            z-index: 2;
+        }
+
+        .product-image {
+            height: 220px;
+            overflow: hidden;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .product-card:hover .product-image img {
+            transform: scale(1.1);
+        }
+
+        .product-content {
+            padding: 1.8rem;
+        }
+
+        .product-price {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--sri-lanka-red);
+            margin: 0.5rem 0;
+        }
+
+        .product-price span {
+            font-size: 1rem;
+            color: var(--dark-gray);
+            font-weight: normal;
+        }
+
+        .product-rating {
+            color: var(--accent-yellow);
+            margin-bottom: 0.5rem;
+        }
+
+        /* New Products Section - Strawberry Foods */
+        .new-products {
+            background-color: var(--cream);
+        }
+
+        .new-products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 3rem;
+            margin-top: 2rem;
+        }
+
+        .new-product-card {
+            background-color: var(--white);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .new-product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .new-product-image {
+            height: 220px;
+            overflow: hidden;
+        }
+
+        .new-product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .new-product-card:hover .new-product-image img {
+            transform: scale(1.1);
+        }
+
+        .new-product-content {
+            padding: 1.8rem;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .flavor-options {
+            margin: 1rem 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .flavor-tag {
+            background-color: var(--light-pink);
+            color: var(--sri-lanka-red);
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        /* Customers Testimonials Section */
+        .testimonials {
+            background-color: var(--white);
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2.5rem;
+            margin-top: 2rem;
+        }
+
+        .testimonial-card {
+            background-color: var(--off-white);
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .testimonial-content {
+            font-style: italic;
+            margin-bottom: 1.5rem;
+            position: relative;
+            padding-left: 1.5rem;
+        }
+
+        .testimonial-content::before {
+            content: '"';
+            font-size: 4rem;
+            color: var(--sri-lanka-red);
+            opacity: 0.3;
+            position: absolute;
+            left: -10px;
+            top: -20px;
+            font-family: Georgia, serif;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .testimonial-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 2px solid var(--sri-lanka-green);
+        }
+
+        .testimonial-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Gardens Section */
+        .gardens {
+            background-color: var(--nuwara-bg);
+        }
+
+        .gardens-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2.5rem;
+            margin-top: 2rem;
+        }
+
+        .garden-card {
+            background-color: var(--white);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .garden-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .garden-image {
+            height: 200px;
+            overflow: hidden;
+        }
+
+        .garden-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .garden-card:hover .garden-image img {
+            transform: scale(1.1);
+        }
+
+        .garden-content {
+            padding: 1.8rem;
+        }
+
+        .garden-location {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--sri-lanka-green);
+            margin-top: 0.5rem;
+        }
+
+        /* Payment & Delivery Section */
+        .payment-delivery {
+            background-color: var(--white);
+        }
+
+        .payment-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+            margin-top: 2rem;
+        }
+
+        .payment-method,
+        .delivery-info {
+            background-color: var(--off-white);
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+        }
+
+        .payment-icons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .payment-icon {
+            background-color: var(--white);
+            width: 70px;
+            height: 70px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: var(--sri-lanka-green);
+            box-shadow: var(--shadow);
+        }
+
+        .delivery-areas {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .area-tag {
+            background-color: var(--light-pink);
+            padding: 0.8rem;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: 600;
+            border-left: 4px solid var(--sri-lanka-green);
+        }
+
+        /* Contact Section */
+        .contact {
+            background-color: var(--nuwara-bg);
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .contact-icon {
+            background-color: var(--sri-lanka-red);
+            color: var(--white);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+        }
+
+        .contact-form {
+            background-color: var(--white);
+            padding: 2.5rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 1rem;
+            border: 1px solid var(--light-gray);
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--sri-lanka-red);
+            box-shadow: 0 0 0 3px rgba(230, 57, 70, 0.2);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--sri-lanka-green);
+            color: var(--white);
+            padding: 3rem 1.5rem;
+        }
+
+        .footer-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-logo {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .footer-logo span {
+            color: var(--sri-lanka-red);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1.2rem;
+            margin-top: 1.5rem;
+        }
+
+        .social-link {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 45px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            transition: var(--transition);
+        }
+
+        .social-link:hover {
+            background-color: var(--sri-lanka-red);
+            transform: translateY(-5px);
+        }
+
+        .footer-heading {
+            font-size: 1.3rem;
+            margin-bottom: 1.5rem;
+            position: relative;
+            padding-bottom: 0.7rem;
+        }
+
+        .footer-heading::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background-color: var(--sri-lanka-red);
+        }
+
+        .footer-links li {
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-link {
+            transition: var(--transition);
+        }
+
+        .footer-link:hover {
+            color: var(--sri-lanka-red);
+            padding-left: 0.5rem;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* Animation for elements */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            animation: fadeInUp 0.8s ease forwards;
+        }
+
+        /* Tabs for product categories */
+        .product-tabs {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 2.5rem;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .tab-btn {
+            padding: 0.8rem 1.8rem;
+            background-color: var(--white);
+            border: 2px solid var(--light-gray);
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .tab-btn.active {
+            background-color: var(--sri-lanka-red);
+            color: var(--white);
+            border-color: var(--sri-lanka-red);
+        }
+
+        .tab-btn:hover:not(.active) {
+            border-color: var(--sri-lanka-red);
+            color: var(--sri-lanka-red);
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+            animation: fadeInUp 0.5s ease forwards;
+        }
+
+        /* Sri Lanka Currency */
+        .lkr {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* Call Now Button */
+        .call-now {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 999;
+            background-color: var(--sri-lanka-green);
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            transition: var(--transition);
+            text-decoration: none;
+        }
+
+        .call-now:hover {
+            background-color: var(--sri-lanka-red);
+            transform: scale(1.1);
+        }
+
+        /* Dark Mode Styles */
+        body.dark-mode {
+            background-color: #121212;
+            color: #e0e0e0;
+        }
+
+        header.dark-mode {
+            background-color: #1e1e1e;
+            color: #e0e0e0;
+        }
+
+        .nav-link {
+            color: #e0e0e0;
+        }
+
+        .nav-link:hover {
+            color: var(--sri-lanka-red);
+        }
+
+        .btn-primary {
+            background-color: var(--sri-lanka-red);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--sri-lanka-green);
+        }
+
+        .btn-secondary {
+            background-color: var(--sri-lanka-green);
+            color: var(--white);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--sri-lanka-red);
+        }
+
+        footer {
+            background-color: #1e1e1e;
+            color: #e0e0e0;
+        }
+
+        .footer-link {
+            color: #e0e0e0;
+        }
+
+        .footer-link:hover {
+            color: var(--sri-lanka-red);
+        }
+
+        /* Responsive Design */
+        @media screen and (max-width: 992px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+
+            h2 {
+                font-size: 2rem;
+            }
+
+            .hero h1 {
+                font-size: 3rem;
+            }
+
+            .about-container {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .about-image {
+                order: -1;
+            }
+
+            .hero-strawberry-logo {
+                width: 200px;
+                height: 200px;
+            }
+        }
+
+        @media screen and (max-width: 768px) {
+            .nav-list {
+                position: fixed;
+                top: 80px;
+                left: 0;
+                width: 100%;
+                background-color: var(--white);
+                flex-direction: column;
+                align-items: center;
+                padding: 2rem 0;
+                box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+                transform: translateY(-100%);
+                opacity: 0;
+                transition: var(--transition);
+                z-index: 999;
+            }
+
+            .nav-list.active {
+                transform: translateY(0);
+                opacity: 1;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .hero {
+                padding: 8rem 1.5rem;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            section {
+                padding: 4rem 1.5rem;
+            }
+
+            .hero-strawberry-logo {
+                width: 150px;
+                height: 150px;
+            }
+        }
+
+        @media screen and (max-width: 576px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+
+            h2 {
+                font-size: 1.8rem;
+            }
+
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero p {
+                font-size: 1.1rem;
+            }
+
+            .btn {
+                padding: 0.8rem 1.8rem;
+                font-size: 1rem;
+            }
+
+            .contact-form {
+                padding: 1.8rem;
+            }
+
+            .hero-strawberry-logo {
+                width: 120px;
+                height: 120px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="flag-stripe"></div>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-strawberry logo-icon"></i>
+                <div>
+                    <div class="logo-text">Strawberry<span>Asia</span></div>
+                    <div class="logo-sri">Nuwara Eliya, Sri Lanka</div>
+                </div>
+            </div>
+
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <nav>
+                <ul class="nav-list" id="navList">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About Us</a></li>
+                    <li><a href="#products" class="nav-link">Fresh Strawberries</a></li>
+                    <li><a href="#new-products" class="nav-link">Strawberry Foods</a></li>
+                    <li><a href="#customers" class="nav-link">Customers</a></li>
+                    <li><a href="#gardens" class="nav-link">Our Gardens</a></li>
+                    <li><a href="#payment" class="nav-link">Payment & Delivery</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-image-overlay">
+            <div class="hero-strawberry-logo">
+                <img src="logo.webp"
+                    alt="Strawberry Asia Company">
+            </div>
+        </div>
+        <div class="container hero-content">
+            <h1 class="fade-in">Premium Strawberries from Nuwara Eliya</h1>
+            <p class="fade-in">Strawberry Asia brings you the finest, juiciest strawberries grown in the cool climate of
+                Nuwara Eliya, Sri Lanka. Experience the taste of nature's sweetness!</p>
+            <div class="location-tag fade-in">
+                <i class="fas fa-map-marker-alt"></i> Nuwara Eliya, Sri Lanka
+            </div>
+            <a href="#products" class="btn btn-primary fade-in">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-title text-center">
+                <h2>Our Story</h2>
+                <p>Fresh from the hills of Nuwara Eliya to your doorstep</p>
+            </div>
+
+            <div class="about-container">
+                <div class="about-content">
+                    <h3>Strawberry Asia - Since 2015</h3>
+                    <p>Founded in 2015, Strawberry Asia has been cultivating premium strawberries in the ideal climate
+                        of Nuwara Eliya, Sri Lanka. Our high-altitude farms provide the perfect conditions for growing
+                        sweet, flavorful berries year-round.</p>
+                    <p>We specialize in both fresh strawberry cultivation and creating delicious strawberry-based
+                        products that showcase the unique taste of Nuwara Eliya strawberries.</p>
+                    <p>Our commitment to sustainable farming practices ensures that every strawberry is grown with care
+                        for both people and the environment.</p>
+
+                    <div class="owner-info">
+                        <div class="owner-avatar">
+                            <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="Fathima Nadha">
+                        </div>
+                        <div>
+                            <h4>Fathima Nadha</h4>
+                            <p><strong>Owner & Founder</strong></p>
+                            <p>"Our mission is to share the exceptional taste of Nuwara Eliya strawberries with all of
+                                Sri Lanka."</p>
+                        </div>
+                    </div>
+
+                    <a href="#contact" class="btn btn-secondary" style="margin-top: 1.5rem;">Visit Our Farm</a>
+                </div>
+                <div class="about-image">
+                    <video width="100%" height="auto" controls style="border-radius: var(--border-radius); display: block;">
+                        <source src="video.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section - Fresh Strawberries -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-title text-center">
+                <h2>Fresh Strawberries</h2>
+                <p>Direct from our Nuwara Eliya farms</p>
+            </div>
+
+            <div class="products-grid">
+                <article class="product-card">
+                    <div class="product-badge">BEST SELLER</div>
+                    <div class="product-image">
+                        <img src="juice.jpg"
+                            alt="Fresh Nuwara Eliya strawberries">
+                    </div>
+                    <div class="product-content">
+                        <h3>Nuwara Eliya Premium Strawberries</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p>Freshly picked, premium quality strawberries from our Nuwara Eliya farms. Sweet, juicy, and
+                            full of flavor.</p>
+                        <div class="product-price">LKR 1,200 <span>per kg</span></div>
+                        <button class="btn btn-primary add-to-cart">Add to Cart</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-badge">ORGANIC</div>
+                    <div class="product-image">
+                        <!-- Organic Strawberries Image -->
+                        <img src="box.webp"
+                            alt="Organic strawberries">
+                    </div>
+                    <div class="product-content">
+                        <h3>Organic Strawberries</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <p>Certified organic strawberries grown without synthetic pesticides or fertilizers. Naturally
+                            sweet and healthy.</p>
+                        <div class="product-price">LKR 1,500 <span>per kg</span></div>
+                        <button class="btn btn-primary add-to-cart">Add to Cart</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-badge">NEW</div>
+                    <div class="product-image">
+                        <!-- Strawberry Gift Basket Image -->
+                        <img src="basket.jpg"
+                            alt="Strawberry gift basket">
+                    </div>
+                    <div class="product-content">
+                        <h3>Strawberry Gift Basket</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>Beautiful gift basket with 2kg of premium strawberries, perfect for special occasions and
+                            gifts.</p>
+                        <div class="product-price">LKR 2,800 <span>per basket</span></div>
+                        <button class="btn btn-primary add-to-cart">Add to Cart</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1065&q=80"
+                            alt="Strawberry plants">
+                    </div>
+                    <div class="product-content">
+                        <h3>Strawberry Plants</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p>Grow your own strawberries with our healthy, ready-to-plant strawberry plants from Nuwara
+                            Eliya.</p>
+                        <div class="product-price">LKR 450 <span>per plant</span></div>
+                        <button class="btn btn-primary add-to-cart">Add to Cart</button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Products Section - Strawberry Foods -->
+    <section class="new-products" id="new-products">
+        <div class="container">
+            <div class="section-title text-center">
+                <h2>Strawberry Foods & Desserts</h2>
+                <p>Delicious creations made with our premium Nuwara Eliya strawberries</p>
+            </div>
+
+            <div class="new-products-grid">
+                <!-- Strawberry Cake Card -->
+                <article class="new-product-card">
+                    <div class="new-product-image">
+                        <img src="choco.jpg"
+                            alt="Strawberry cake">
+                    </div>
+                    <div class="new-product-content">
+                        <h3>Strawberry Cream Cake</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span style="color: var(--dark-gray); margin-left: 0.5rem;">(4.7)</span>
+                        </div>
+                        <p>Moist vanilla sponge layered with fresh strawberry cream and topped with whole Nuwara Eliya
+                            strawberries.</p>
+
+                        <div class="flavor-options">
+                            <span class="flavor-tag">6-inch</span>
+                            <span class="flavor-tag">8-inch</span>
+                            <span class="flavor-tag">Chocolate</span>
+                        </div>
+
+                        <div class="product-price" style="margin-top: auto;">
+                            <span style="font-size: 1.8rem;">LKR 2,500</span> <span
+                                style="font-size: 1rem; color: var(--dark-gray);">(6-inch)</span>
+                        </div>
+                        <button class="btn btn-pink add-to-cart" style="width: 100%; margin-top: 1rem;">Order
+                            Now</button>
+                    </div>
+                </article>
+
+                <!-- Strawberry Milkshake Card -->
+                <article class="new-product-card">
+                    <div class="new-product-image">
+                        <img src="shake.webp"
+                            alt="Strawberry milkshake">
+                    </div>
+                    <div class="new-product-content">
+                        <h3>Fresh Strawberry Milkshake</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span style="color: var(--dark-gray); margin-left: 0.5rem;">(4.9)</span>
+                        </div>
+                        <p>Creamy milkshake made with fresh Nuwara Eliya strawberries, vanilla ice cream, and a touch of
+                            local honey.</p>
+
+                        <div class="flavor-options">
+                            <span class="flavor-tag">Regular</span>
+                            <span class="flavor-tag">Large</span>
+                            <span class="flavor-tag">Chocolate</span>
+                            <span class="flavor-tag">Banana</span>
+                        </div>
+
+                        <div class="product-price" style="margin-top: auto;">
+                            <span style="font-size: 1.8rem;">LKR 650</span> <span
+                                style="font-size: 1rem; color: var(--dark-gray);">(Regular)</span>
+                        </div>
+                        <button class="btn btn-pink add-to-cart" style="width: 100%; margin-top: 1rem;">Add to
+                            Order</button>
+                    </div>
+                </article>
+
+                <!-- Strawberry Jam Card -->
+                <article class="new-product-card">
+                    <div class="new-product-image">
+                        <img src="jam.jpg"
+                            alt="Strawberry jam">
+                    </div>
+                    <div class="new-product-content">
+                        <h3>Homemade Strawberry Jam</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span style="color: var(--dark-gray); margin-left: 0.5rem;">(4.3)</span>
+                        </div>
+                        <p>Traditional homemade strawberry jam made with our ripest berries and minimal sugar. Perfect
+                            with toast and roti.</p>
+
+                        <div class="flavor-options">
+                            <span class="flavor-tag">250g Jar</span>
+                            <span class="flavor-tag">500g Jar</span>
+                            <span class="flavor-tag">Sugar-Free</span>
+                        </div>
+
+                        <div class="product-price" style="margin-top: auto;">
+                            <span style="font-size: 1.8rem;">LKR 850</span> <span
+                                style="font-size: 1rem; color: var(--dark-gray);">(500g)</span>
+                        </div>
+                        <button class="btn btn-pink add-to-cart" style="width: 100%; margin-top: 1rem;">Order
+                            Now</button>
+                    </div>
+                </article>
+
+                <!-- Strawberry Yogurt Card -->
+                <article class="new-product-card">
+                    <div class="new-product-image">
+                        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=987&q=80"
+                            alt="Strawberry yogurt">
+                    </div>
+                    <div class="new-product-content">
+                        <h3>Strawberry Yogurt</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span style="color: var(--dark-gray); margin-left: 0.5rem;">(4.6)</span>
+                        </div>
+                        <p>Creamy yogurt with fresh strawberry pieces. Made with local curd and our premium
+                            strawberries.</p>
+
+                        <div class="flavor-options">
+                            <span class="flavor-tag">200g Cup</span>
+                            <span class="flavor-tag">500g Tub</span>
+                            <span class="flavor-tag">Low-Fat</span>
+                        </div>
+
+                        <div class="product-price" style="margin-top: auto;">
+                            <span style="font-size: 1.8rem;">LKR 350</span> <span
+                                style="font-size: 1rem; color: var(--dark-gray);">(200g)</span>
+                        </div>
+                        <button class="btn btn-pink add-to-cart" style="width: 100%; margin-top: 1rem;">Add to
+                            Order</button>
+                    </div>
+                </article>
+            </div>
+
+            <div class="text-center" style="margin-top: 3rem;">
+                <h3>Custom Cake Orders Available</h3>
+                <p>We create custom strawberry cakes for birthdays, weddings, and special occasions. Contact us to
+                    discuss your custom cake design.</p>
+                <a href="#contact" class="btn btn-secondary">Inquire About Custom Cakes</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customers Testimonials Section -->
+    <section class="testimonials" id="customers">
+        <div class="container">
+            <div class="section-title text-center">
+                <h2>Happy Customers</h2>
+                <p>What our customers say about Strawberry Asia</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        "The best strawberries I've ever tasted in Sri Lanka! Ordered 2kg for my daughter's birthday
+                        party and everyone loved them. Fresh, sweet, and delivered on time."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Customer">
+                        </div>
+                        <div>
+                            <h4>Chamari Perera</h4>
+                            <p>Colombo</p>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        "Ordered the strawberry cake for our anniversary. It was absolutely delicious! Moist, fresh, and
+                        not too sweet. Will definitely order again for special occasions."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            <img src="choco.jpg" alt="Customer">
+                        </div>
+                        <div>
+                            <h4>Rajith Fernando</h4>
+                            <p>Kandy</p>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        "As a restaurant owner, I source strawberries from Strawberry Asia regularly. Consistent
+                        quality, fresh delivery, and their strawberry jam is a customer favorite!"
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            <img src="https://randomuser.me/api/portraits/women/67.jpg" alt="Customer">
+                        </div>
+                        <div>
+                            <h4>Nimali Silva</h4>
+                            <p>Restaurant Owner, Nuwara Eliya</p>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gardens Section -->
+    <section class="gardens" id="gardens">
+        <div class="container">
+            <div class="section-title text-center">
+                <h2>Our Nuwara Eliya Gardens</h2>
+                <p>Explore our beautiful strawberry farms in the hills of Nuwara Eliya</p>
+            </div>
+
+            <div class="gardens-grid">
+                <div class="garden-card">
+                    <div class="garden-image">
+                        <!-- Main Strawberry Garden Image -->
+                        <img src="images.jpg"
+                            alt="Main Strawberry Garden">
+                    </div>
+                    <div class="garden-content">
+                        <h3>Main Strawberry Garden</h3>
+                        <p>Our flagship 5-acre garden located in the heart of Nuwara Eliya. This is where we grow our
+                            premium strawberries using traditional methods combined with modern farming techniques.</p>
+                        <div class="garden-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Hakgala Road, Nuwara Eliya</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="garden-card">
+                    <div class="garden-image">
+                        <img src="garden.webp"
+                            alt="Organic Strawberry Farm">
+                    </div>
+                    <div class="garden-content">
+                        <h3>Organic Strawberry Farm</h3>
+                        <p>Our certified organic farm where we grow strawberries without any synthetic pesticides or
+                            fertilizers. This 3-acre farm produces our healthiest, most natural berries.</p>
+                        <div class="garden-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Ramboda, Nuwara Eliya</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="garden-card">
+                    <div class="garden-image">
+                        <img src="star.jpg"
+                            alt="Research & Development Garden">
+                    </div>
+                    <div class="garden-content">
+                        <h3>Research & Development Garden</h3>
+                        <p>Our experimental garden where we test new strawberry varieties and growing techniques. This
+                            is where innovation meets tradition in strawberry farming.</p>
+                        <div class="garden-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Labookellie, Nuwara Eliya</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center" style="margin-top: 3rem;">
+                <h3>Farm Tours Available</h3>
+                <p>Visit our gardens and experience strawberry farming firsthand. Learn about our cultivation methods
+                    and taste strawberries straight from the plants.</p>
+                <a href="#contact" class="btn btn-primary">Book a Farm Tour</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Payment & Delivery Section -->
+    <section class="payment-delivery" id="payment">
+        <div class="container">
+            <div class="section-title text-center">
+                <h2>Payment & Delivery</h2>
+                <p>Convenient payment options and Nuwara Eliya delivery service</p>
+            </div>
+
+            <div class="payment-container">
+                <div class="payment-method">
+                    <h3>Payment Methods</h3>
+                    <p>We offer multiple payment options for your convenience:</p>
+
+                    <div class="payment-icons">
+                        <div class="payment-icon">
+                            <i class="fas fa-money-bill-wave"></i>
+                        </div>
+                        <div class="payment-icon">
+                            <i class="fas fa-university"></i>
+                        </div>
+                        <div class="payment-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <div class="payment-icon">
+                            <i class="fas fa-credit-card"></i>
+                        </div>
+                    </div>
+
+                    <ul style="margin-top: 1.5rem; padding-left: 1rem;">
+                        <li style="margin-bottom: 0.8rem; display: flex; align-items: flex-start;">
+                            <i class="fas fa-check-circle"
+                                style="color: var(--sri-lanka-green); margin-right: 0.5rem; margin-top: 0.3rem;"></i>
+                            <span><strong>Cash on Delivery:</strong> Available for all Nuwara Eliya deliveries</span>
+                        </li>
+                        <li style="margin-bottom: 0.8rem; display: flex; align-items: flex-start;">
+                            <i class="fas fa-check-circle"
+                                style="color: var(--sri-lanka-green); margin-right: 0.5rem; margin-top: 0.3rem;"></i>
+                            <span><strong>Bank Deposit:</strong> Commercial Bank, Peoples Bank, Bank of Ceylon</span>
+                        </li>
+                        <li style="margin-bottom: 0.8rem; display: flex; align-items: flex-start;">
+                            <i class="fas fa-check-circle"
+                                style="color: var(--sri-lanka-green); margin-right: 0.5rem; margin-top: 0.3rem;"></i>
+                            <span><strong>Mobile Payments:</strong> FriMi, mCash, Genie</span>
+                        </li>
+                        <li style="display: flex; align-items: flex-start;">
+                            <i class="fas fa-check-circle"
+                                style="color: var(--sri-lanka-green); margin-right: 0.5rem; margin-top: 0.3rem;"></i>
+                            <span><strong>Credit/Debit Cards:</strong> Visa and Mastercard accepted</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="delivery-info">
+                    <h3>Delivery Information</h3>
+                    <p>We deliver fresh strawberries and strawberry products throughout Nuwara Eliya:</p>
+
+                    <div class="delivery-areas">
+                        <div class="area-tag">Nuwara Eliya Town</div>
+                        <div class="area-tag">Ramboda</div>
+                        <div class="area-tag">Hakgala</div>
+                        <div class="area-tag">Labookellie</div>
+                        <div class="area-tag">Maussakelle</div>
+                        <div class="area-tag">Sita Eliya</div>
+                        <div class="area-tag">Ginigathhena</div>
+                        <div class="area-tag">Nanuoya</div>
+                    </div>
+
+                    <div
+                        style="margin-top: 1.5rem; padding: 1rem; background-color: var(--light-pink); border-radius: 8px;">
+                        <h4 style="color: var(--sri-lanka-red); margin-bottom: 0.5rem;">Delivery Charges</h4>
+                        <ul style="padding-left: 1rem;">
+                            <li style="margin-bottom: 0.5rem;">Nuwara Eliya Town: <strong>FREE</strong> (Orders over LKR
+                                2,000)</li>
+                            <li style="margin-bottom: 0.5rem;">Nuwara Eliya Town: <strong>LKR 200</strong> (Orders under
+                                LKR 2,000)</li>
+                            <li>Outside Town Areas: <strong>LKR 300-500</strong> (Depending on distance)</li>
+                        </ul>
+                    </div>
+
+                    <p style="margin-top: 1.5rem; font-style: italic;">
+                        <i class="fas fa-info-circle" style="color: var(--sri-lanka-red); margin-right: 0.5rem;"></i>
+                        Delivery within 24 hours for Nuwara Eliya. For other areas in Sri Lanka, please contact us for
+                        delivery options.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-title text-center">
+                <h2>Contact Us</h2>
+                <p>Get in touch with Strawberry Asia</p>
+            </div>
+
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Visit Our Farm & Store</h3>
+                    <p>We welcome visitors to our strawberry farm in Nuwara Eliya. Come see how we grow our strawberries
+                        and taste them fresh from the field!</p>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Farm Address</h4>
+                            <p>Strawberry Asia Farm<br>Hakgala Road, Nuwara Eliya 22200<br>Sri Lanka</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4>Phone Numbers</h4>
+                            <p>+94 76 612 4790 (Primary)<br>+94 52 222 3456 (Farm)</p>
+                            <p style="color: var(--sri-lanka-red); font-weight: bold; margin-top: 0.5rem;">
+                                <i class="fab fa-whatsapp" style="color: #25D366;"></i> Available on WhatsApp
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>orders@strawberryasia.lk<br>fathima@strawberryasia.lk</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h4>Opening Hours</h4>
+                            <p>Farm & Store: 8:00 AM - 6:00 PM Daily<br>Online Orders: 24/7</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h3>Send Order Inquiry</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" class="form-control" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" class="form-control" id="phone" placeholder="Phone Number" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form-control" id="email" placeholder="Email Address">
+                        </div>
+                        <div class="form-group">
+                            <select class="form-control" id="inquiry-type" required>
+                                <option value="">Select Inquiry Type</option>
+                                <option value="fresh-order">Fresh Strawberry Order</option>
+                                <option value="cake-order">Strawberry Cake Order</option>
+                                <option value="food-order">Strawberry Food Order</option>
+                                <option value="farm-visit">Farm Visit Inquiry</option>
+                                <option value="wholesale">Wholesale Inquiry</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-control" id="message" rows="5"
+                                placeholder="Your Message / Order Details" required></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label style="display: block; margin-bottom: 0.5rem;">
+                                <input type="checkbox" required>
+                                I agree to the terms and conditions
+                            </label>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <div class="footer-logo">Strawberry<span>Asia</span></div>
+                    <p>Premium strawberries and strawberry products from the heart of Nuwara Eliya, Sri Lanka. Owned and
+                        operated by Fathima Nadha.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/94766124790" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home" class="footer-link">Home</a></li>
+                        <li><a href="#about" class="footer-link">About Us</a></li>
+                        <li><a href="#products" class="footer-link">Fresh Strawberries</a></li>
+                        <li><a href="#new-products" class="footer-link">Strawberry Foods</a></li>
+                        <li><a href="#customers" class="footer-link">Customers</a></li>
+                        <li><a href="#gardens" class="footer-link">Our Gardens</a></li>
+                        <li><a href="#payment" class="footer-link">Payment & Delivery</a></li>
+                        <li><a href="#contact" class="footer-link">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Our Products</h4>
+                    <ul class="footer-links">
+                        <li><a href="#products" class="footer-link">Fresh Strawberries</a></li>
+                        <li><a href="#new-products" class="footer-link">Strawberry Cakes</a></li>
+                        <li><a href="#new-products" class="footer-link">Strawberry Milkshakes</a></li>
+                        <li><a href="#new-products" class="footer-link">Strawberry Jam</a></li>
+                        <li><a href="#new-products" class="footer-link">Chocolate Strawberries</a></li>
+                        <li><a href="#new-products" class="footer-link">Strawberry Yogurt</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Contact Info</h4>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-phone" style="margin-right: 0.5rem;"></i> +94 76 612 4790</li>
+                        <li><i class="fas fa-map-marker-alt" style="margin-right: 0.5rem;"></i> Hakgala Road, Nuwara
+                            Eliya</li>
+                        <li><i class="fas fa-envelope" style="margin-right: 0.5rem;"></i> orders@strawberryasia.lk</li>
+                        <li><i class="fas fa-user" style="margin-right: 0.5rem;"></i> Owner: Fathima Nadha</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <p>&copy; 2023 Strawberry Asia, Nuwara Eliya, Sri Lanka. All rights reserved. | Owned by Fathima Nadha |
+                    Phone: +94 76 612 4790</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Call Now Button -->
+    <a href="tel:+94766124790" class="call-now">
+        <i class="fas fa-phone"></i>
+    </a>
+
+    <button class="dark-mode-btn" id="darkModeBtn" title="Toggle Dark Mode">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <script>
+        // JavaScript for interactive features
+        document.addEventListener('DOMContentLoaded', function () {
+            // Mobile menu toggle
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const navList = document.getElementById('navList');
+
+            mobileMenuBtn.addEventListener('click', function () {
+                navList.classList.toggle('active');
+                const icon = mobileMenuBtn.querySelector('i');
+                if (navList.classList.contains('active')) {
+                    icon.classList.remove('fa-bars');
+                    icon.classList.add('fa-times');
+                } else {
+                    icon.classList.remove('fa-times');
+                    icon.classList.add('fa-bars');
+                }
+            });
+
+            // Close mobile menu when clicking a nav link
+            const navLinks = document.querySelectorAll('.nav-link');
+            navLinks.forEach(link => {
+                link.addEventListener('click', function () {
+                    navList.classList.remove('active');
+                    const icon = mobileMenuBtn.querySelector('i');
+                    icon.classList.remove('fa-times');
+                    icon.classList.add('fa-bars');
+                });
+            });
+
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+
+            // Add to cart functionality
+            const addToCartButtons = document.querySelectorAll('.add-to-cart');
+            addToCartButtons.forEach(button => {
+                button.addEventListener('click', function () {
+                    const productCard = this.closest('.product-card, .new-product-card');
+                    const productName = productCard.querySelector('h3').textContent;
+                    const productPrice = productCard.querySelector('.product-price').textContent;
+
+                    // Animation effect
+                    const originalText = this.textContent;
+                    this.textContent = 'Added to Cart!';
+                    this.style.backgroundColor = '#00534C';
+
+                    // Create a floating cart animation
+                    const cartIcon = document.querySelector('.fa-shopping-cart') || document.querySelector('.logo-icon');
+                    const buttonRect = this.getBoundingClientRect();
+
+                    // Create flying item animation
+                    const flyingItem = document.createElement('div');
+                    flyingItem.innerHTML = '🍓';
+                    flyingItem.style.position = 'fixed';
+                    flyingItem.style.left = `${buttonRect.left + buttonRect.width / 2}px`;
+                    flyingItem.style.top = `${buttonRect.top}px`;
+                    flyingItem.style.fontSize = '20px';
+                    flyingItem.style.zIndex = '10000';
+                    flyingItem.style.transition = 'all 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55)';
+                    document.body.appendChild(flyingItem);
+
+                    // Animate to cart
+                    setTimeout(() => {
+                        const cartRect = cartIcon.getBoundingClientRect();
+                        flyingItem.style.left = `${cartRect.left + cartRect.width / 2}px`;
+                        flyingItem.style.top = `${cartRect.top + cartRect.height / 2}px`;
+                        flyingItem.style.opacity = '0.5';
+                        flyingItem.style.transform = 'scale(0.5)';
+                    }, 10);
+
+                    // Remove flying item after animation
+                    setTimeout(() => {
+                        document.body.removeChild(flyingItem);
+                    }, 800);
+
+                    // Reset button after 2 seconds
+                    setTimeout(() => {
+                        this.textContent = originalText;
+                        this.style.backgroundColor = '';
+                    }, 2000);
+
+                    // Show notification
+                    showNotification(`Added ${productName} to your cart! ${productPrice}`);
+
+                    // Update cart count
+                    cartItems++;
+                    updateCartCount();
+                });
+            });
+
+            // Contact form submission
+            const contactForm = document.getElementById('contactForm');
+            contactForm.addEventListener('submit', function (e) {
+                e.preventDefault();
+
+                // Get form values
+                const name = document.getElementById('name').value;
+                const phone = document.getElementById('phone').value;
+                const inquiryType = document.getElementById('inquiry-type').value;
+                const message = document.getElementById('message').value;
+
+                // In a real application, you would send this data to a server
+                // For now, we'll just show a success message
+                let inquiryText = '';
+                if (inquiryType) {
+                    const optionText = document.querySelector(`#inquiry-type option[value="${inquiryType}"]`).textContent;
+                    inquiryText = ` regarding ${optionText}`;
+                }
+
+                showNotification(`Thank you, ${name}! Your order inquiry${inquiryText} has been sent. We'll contact you on ${phone} within 2 hours.`);
+
+                // Reset form
+                contactForm.reset();
+            });
+
+            // Notification function
+            function showNotification(message) {
+                // Remove any existing notifications
+                const existingNotifications = document.querySelectorAll('.notification');
+                existingNotifications.forEach(notification => {
+                    notification.parentNode.removeChild(notification);
+                });
+
+                // Create notification element
+                const notification = document.createElement('div');
+                notification.textContent = message;
+                notification.classList.add('notification');
+                notification.style.cssText = `
+                    position: fixed;
+                    top: 100px;
+                    right: 20px;
+                    background-color: var(--sri-lanka-green);
+                    color: white;
+                    padding: 1rem 1.5rem;
+                    border-radius: 8px;
+                    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+                    z-index: 9999;
+                    transform: translateX(120%);
+                    transition: transform 0.3s ease;
+                    max-width: 300px;
+                    font-weight: 600;
+                `;
+
+                document.body.appendChild(notification);
+
+                // Show notification
+                setTimeout(() => {
+                    notification.style.transform = 'translateX(0)';
+                }, 10);
+
+                // Hide and remove notification after 4 seconds
+                setTimeout(() => {
+                    notification.style.transform = 'translateX(120%)';
+                    setTimeout(() => {
+                        if (notification.parentNode) {
+                            notification.parentNode.removeChild(notification);
+                        }
+                    }, 300);
+                }, 4000);
+            }
+
+            // Fade-in animation on scroll
+            const fadeElements = document.querySelectorAll('.fade-in');
+
+            function checkFade() {
+                fadeElements.forEach(element => {
+                    const elementTop = element.getBoundingClientRect().top;
+                    const windowHeight = window.innerHeight;
+
+                    if (elementTop < windowHeight - 100) {
+                        element.style.opacity = '1';
+                        element.style.transform = 'translateY(0)';
+                    }
+                });
+            }
+
+            // Set initial state for fade elements
+            fadeElements.forEach(element => {
+                element.style.opacity = '0';
+                element.style.transform = 'translateY(30px)';
+                element.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+            });
+
+            // Check on load and scroll
+            window.addEventListener('load', checkFade);
+            window.addEventListener('scroll', checkFade);
+
+            // Initialize check
+            checkFade();
+
+            // Add hover effect to product cards with JavaScript fallback
+            const productCards = document.querySelectorAll('.product-card, .new-product-card, .garden-card, .testimonial-card');
+            productCards.forEach(card => {
+                card.addEventListener('mouseenter', function () {
+                    this.style.transform = 'translateY(-10px)';
+                });
+
+                card.addEventListener('mouseleave', function () {
+                    this.style.transform = 'translateY(0)';
+                });
+            });
+
+            // Add cart counter to header
+            const logo = document.querySelector('.logo');
+            const cartCounter = document.createElement('div');
+            cartCounter.innerHTML = `
+                <div style="position: relative; margin-left: 1rem;">
+                    <i class="fas fa-shopping-cart" style="font-size: 1.5rem; color: var(--sri-lanka-green);"></i>
+                    <span id="cartCount" style="position: absolute; top: -8px; right: -8px; background-color: var(--sri-lanka-red); color: white; border-radius: 50%; width: 20px; height:  20px; display: flex; align-items: center; justify-content: center; font-size: 0.8rem; font-weight: bold;">0</span>
+                </div>
+            `;
+            logo.appendChild(cartCounter);
+
+            // Cart functionality
+            let cartItems = 0;
+
+            function updateCartCount() {
+                document.getElementById('cartCount').textContent = cartItems;
+            }
+
+            // Initialize cart count
+            updateCartCount();
+
+            // Sri Lanka flag animation on scroll
+            const flagStripe = document.querySelector('.flag-stripe');
+            window.addEventListener('scroll', function () {
+                const scrollPosition = window.scrollY;
+                flagStripe.style.height = `${4 + scrollPosition * 0.01}px`;
+            });
+
+            // Animate strawberry logo in hero section
+            const strawberryLogo = document.querySelector('.hero-strawberry-logo');
+            window.addEventListener('scroll', function () {
+                const scrollPosition = window.scrollY;
+                const opacity = Math.max(0.3, 0.7 - scrollPosition * 0.001);
+                const scale = Math.max(0.8, 1 - scrollPosition * 0.0005);
+
+                strawberryLogo.style.opacity = opacity;
+                strawberryLogo.style.transform = `scale(${scale})`;
+            });
+
+            // Dark mode toggle
+            const darkModeBtn = document.getElementById('darkModeBtn');
+            darkModeBtn.addEventListener('click', function () {
+                document.body.classList.toggle('dark-mode');
+                const isDarkMode = document.body.classList.contains('dark-mode');
+
+                // Update button icon
+                const icon = darkModeBtn.querySelector('i');
+                if (isDarkMode) {
+                    icon.classList.remove('fa-moon');
+                    icon.classList.add('fa-sun');
+                } else {
+                    icon.classList.remove('fa-sun');
+                    icon.classList.add('fa-moon');
+                }
+
+                // Save preference to localStorage
+                localStorage.setItem('darkMode', isDarkMode ? 'enabled' : 'disabled');
+            });
+
+            // Check and apply dark mode preference on load
+            const darkModePreference = localStorage.getItem('darkMode');
+            if (darkModePreference === 'enabled') {
+                document.body.classList.add('dark-mode');
+                const icon = darkModeBtn.querySelector('i');
+                icon.classList.remove('fa-moon');
+                icon.classList.add('fa-sun');
+            }
+        });
+    </script>
+</body>
+
+</html>
